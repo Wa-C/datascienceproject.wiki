@@ -1,4 +1,3 @@
-Here is a GitHub Wiki structure based on the provided end-to-end Data Science workflow. You can copy this structure into your GitHub repository's Wiki section to organize the steps for your project.
 
 ---
 
