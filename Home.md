@@ -1,7 +1,7 @@
 
 ---
 
-# Data Science End-to-End Project Workflow
+# Data Science End-to-End Project Workflow (MLOps)
 
 ## Table of Contents
 
